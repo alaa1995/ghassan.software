@@ -1,263 +1,325 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
-
 <head>
-
 <meta charset="UTF-8">
-
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#e40087">
+<meta name="description" content="Ghassan Softwareوير — شريكك الرقمي لتطوير المواقع والتطبيقات وتصميم الهوية البصرية وإعلانات السوشيال ميديا.">
+<title>Ghassan Softwareوير | نحول أفكارك إلى تجارب رقمية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+ 
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#e50089;--teal:#22b9c3;--ink:#172334;--muted:#78808d;--line:#eaecef;--light:#f7f9fb;--radius:20px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;font-family:'Tajawal',sans-serif;background:#fff;color:var(--ink);line-height:1.7}button,input,textarea,select{font:inherit}button,a{-webkit-tap-highlight-color:transparent}button{cursor:pointer}a{color:inherit;text-decoration:none}button:focus-visible,a:focus-visible{outline:3px solid var(--teal);outline-offset:5px}button{border:0}::selection{background:#fbd4eb}.container{width:min(1180px,calc(100% - 64px));margin:auto}.header{height:100px;background:rgba(255,255,255,.94);border-bottom:1px solid #f0f1f3;position:sticky;top:0;z-index:50;backdrop-filter:blur(16px)}.header-inner{height:100%;display:flex;align-items:center;justify-content:space-between;gap:28px}.brand{display:flex;align-items:center;gap:9px;flex-shrink:0}.brand-icon{width:43px;height:54px}.brand-text{display:flex;flex-direction:column;line-height:1.3}.brand-text strong{font-family:Manrope,sans-serif;font-size:16px;letter-spacing:-.5px}.brand-text strong span{color:var(--pink)}.brand-text small{font-size:10px;letter-spacing:3.8px;color:var(--muted);margin-top:4px;text-align:center}.nav{display:flex;gap:29px;font-size:14px;font-weight:600}.nav a{position:relative;padding:12px 0;transition:color .2s}.nav a:hover,.nav a.active{color:var(--pink)}.nav a.active:after{content:"";position:absolute;bottom:4px;width:5px;height:5px;border-radius:50%;background:var(--pink);right:calc(50% - 2px)}.button{display:inline-flex;align-items:center;justify-content:center;gap:13px;padding:13px 24px;border-radius:9px;font-weight:700;font-size:14px;transition:transform .2s,box-shadow .2s,background .2s;line-height:1.7}.button:hover{transform:translateY(-3px)}.primary{background:var(--pink);color:#fff;box-shadow:0 7px 18px #e500891b}.primary:hover{background:#ce007b;box-shadow:0 10px 24px #e5008930}.secondary{border:1px solid #dfe3e8;background:white;color:var(--ink)}.arrow{font-family:Arial,sans-serif;font-size:20px;font-weight:400}.menu-toggle{display:none;background:#f5f6f8;font-size:24px;width:44px;height:44px;border-radius:8px}.hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 8% 45%,#e9f9fa80,transparent 41%),radial-gradient(ellipse at 88% 10%,#fff2f950,transparent 35%)}.hero-inner{min-height:660px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:65px;padding-top:57px;padding-bottom:65px}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--pink);font-weight:700;font-size:13px}.eyebrow:before{content:"";width:23px;height:2px;background:currentColor}.hero-badge{display:inline-flex;align-items:center;gap:8px;font-size:12px;color:#63737c;background:#f1f9f9;border:1px solid #deeff0;border-radius:30px;padding:5px 12px}.hero-badge span{width:6px;height:6px;background:var(--teal);border-radius:50%;box-shadow:0 0 0 4px #23b9c311}.hero h1{font-size:clamp(38px,4.1vw,58px);line-height:1.4;font-weight:800;letter-spacing:-1.6px;margin:23px 0 18px}.hero h1 em{font-style:normal;color:var(--pink);position:relative;display:inline-block}.hero h1 em:after{content:"";position:absolute;bottom:2px;right:0;left:0;height:7px;background:#f9d6eb;border-radius:50%;z-index:-1;transform:rotate(-2deg)}.hero-copy>p{font-size:17px;color:var(--muted);max-width:465px;line-height:1.95;margin:0 0 27px}.hero-actions{display:flex;gap:13px;align-items:center}.hero-proof{display:flex;align-items:center;gap:13px;margin-top:32px}.avatars{display:flex;direction:ltr;padding-left:8px}.avatar{width:32px;height:32px;border-radius:50%;border:3px solid #fff;margin-left:-8px;display:grid;place-items:center;font-size:12px;font-weight:700;background:#f5e4e1;color:#875f50}.avatar:nth-child(2){background:#dbedf0;color:#387580}.avatar:nth-child(3){background:#e9e3f5;color:#78539c}.avatar:nth-child(4){background:#172334;color:white;font-size:9px}.proof-text{font-size:12px;color:var(--muted);line-height:1.6}.stars{color:#edb343;letter-spacing:2px;font-size:11px}.proof-text b{color:var(--ink);font-weight:700}
+.hero-art{position:relative;height:450px;direction:ltr}.art-orbit{position:absolute;width:420px;height:420px;border:1px dashed #d4e8e9;border-radius:50%;left:33px;top:10px}.art-orbit:after{content:"";position:absolute;inset:32px;border:1px solid #eef1f3;border-radius:50%}.art-glow{position:absolute;width:340px;height:340px;left:70px;top:60px;background:linear-gradient(140deg,#e8f7f7,#fbecf7);border-radius:50%;filter:blur(17px)}.browser{position:absolute;top:62px;left:23px;width:448px;height:304px;background:white;border-radius:12px;box-shadow:0 24px 60px #253a4d18;border:1px solid #edf0f3;transform:rotate(-4deg);overflow:hidden}.browser-bar{height:32px;border-bottom:1px solid #eff1f4;display:flex;align-items:center;padding:0 12px;gap:4px;background:#fff}.browser-bar i{width:6px;height:6px;border-radius:50%;background:#ffb4ba}.browser-bar i:nth-child(2){background:#f8d48c}.browser-bar i:nth-child(3){background:#a8dfc5}.url{font-size:7px;color:#a5adb8;margin:auto;background:#f5f7f9;border-radius:3px;width:170px;text-align:center;line-height:16px}.mock-nav{display:flex;align-items:center;justify-content:space-between;padding:16px 23px;font-family:Manrope,sans-serif;font-size:8px}.mock-logo{font-size:13px;font-weight:800;color:#243a45}.mock-logo span{color:var(--teal)}.mock-links{color:#929da4;font-size:6px;word-spacing:9px}.mock-main{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:7px 23px}.mock-copy{padding-top:7px}.mock-small{font-size:6px;color:var(--teal);letter-spacing:1.3px}.mock-title{font:800 27px/1.2 Manrope,sans-serif;letter-spacing:-1px;margin:8px 0 10px;color:#203743}.mock-title span{color:var(--teal)}.mock-line{height:3px;width:95%;background:#ebeff1;margin-bottom:5px}.mock-line.short{width:70%}.mock-button{display:inline-block;background:#203743;color:#fff;border-radius:4px;font-size:6px;padding:7px 12px;margin-top:11px}.mock-shape{position:relative;height:169px;background:#f0f9f7;border-radius:60px 8px 60px 8px;overflow:hidden;display:grid;place-items:center}.abstract-ring{width:103px;height:103px;border:23px solid #35bfc6;border-radius:50%;transform:rotate(-25deg);box-shadow:13px 11px 0 #d4ece7,22px 19px 0 #e5f1ed}.abstract-ring:after{content:"";position:absolute;inset:-33px;border:12px solid #88d9d6;border-radius:50%;clip-path:polygon(0 0,100% 0,100% 55%,0 55%)}.mock-bottom{display:flex;gap:12px;margin:16px 23px}.mock-tile{height:37px;flex:1;border:1px solid #edf1f3;border-radius:5px;padding:8px;font-size:6px;color:#9aa4aa}.mock-tile b{display:block;font-size:10px;color:#2f4a55}.phone{position:absolute;width:115px;height:226px;left:5px;top:228px;border:5px solid #24313d;border-radius:23px;box-shadow:8px 15px 24px #1c30451c;background:#fbf8fc;transform:rotate(7deg);padding:17px 8px 8px;z-index:3;overflow:hidden}.phone:before{content:"";position:absolute;top:0;width:43px;height:9px;left:31px;background:#24313d;border-radius:0 0 8px 8px}.phone-top{font-size:6px;display:flex;justify-content:space-between;color:#6d6371}.phone-title{font-size:11px;font-weight:800;line-height:1.4;margin-top:12px;direction:rtl}.phone-banner{margin-top:9px;background:#f7dfed;border-radius:7px;padding:8px;font-size:6px;color:#a52a79;height:57px;position:relative}.phone-banner:after{content:"✦";position:absolute;right:6px;bottom:-2px;font-size:36px;color:#e587ba}.phone-cards{display:flex;gap:5px;margin-top:9px}.phone-card{height:43px;flex:1;background:#e1efef;border-radius:5px;display:grid;place-items:center;color:#2ca3a9;font-size:20px}.phone-card:nth-child(2){background:#eee5f5;color:#9f79b6}.phone-bottom{margin-top:11px;background:white;border-radius:4px;font-size:10px;word-spacing:8px;text-align:center;color:#adb2bd}.float-tag{position:absolute;z-index:5;background:#fff;padding:10px 14px;border:1px solid #f0f1f4;border-radius:10px;box-shadow:0 10px 30px #18354b0c;display:flex;align-items:center;gap:10px;direction:rtl;font-size:10px}.float-tag strong{display:block;font-size:12px}.tag-icon{width:32px;height:32px;display:grid;place-items:center;border-radius:9px;font-size:17px;color:var(--teal);background:#eaf9f8}.tag-code{right:-14px;top:29px;transform:rotate(4deg)}.tag-done{right:5px;bottom:29px;transform:rotate(-3deg)}.tag-done .tag-icon{background:#fceaf5;color:var(--pink)}.float-tag small{color:var(--muted);font-size:9px}.art-spark{position:absolute;color:var(--pink);font-size:30px;left:17px;top:23px}.art-dot{position:absolute;background:var(--teal);width:8px;height:8px;border-radius:50%;right:16px;bottom:140px}.stats-strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff}.stats{display:grid;grid-template-columns:repeat(4,1fr);padding:27px 0}.stat{text-align:center;border-left:1px solid var(--line)}.stat:last-child{border-left:0}.stat strong{font-family:Manrope,sans-serif;font-size:31px;font-weight:800;line-height:1.4;display:block;direction:ltr}.stat strong span{color:var(--teal);font-size:24px}.stat small{color:var(--muted);font-size:13px}.section{padding:91px 0}.section-head{text-align:center;margin-bottom:42px}.section-head h2,.about-copy h2{font-size:34px;line-height:1.5;letter-spacing:-.8px;margin:11px 0;font-weight:800}.section-head p{color:var(--muted);font-size:15px;margin:0}.services{background:#fbfcfd}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:21px}.service-card{background:#fff;border:1px solid #e9edf1;border-radius:14px;padding:28px;transition:transform .25s,border-color .25s,box-shadow .25s;position:relative}.service-card:hover{transform:translateY(-5px);border-color:#efb4d6;box-shadow:0 14px 32px #17233405}.service-icon{width:49px;height:49px;border-radius:12px;background:#fcebf5;color:var(--pink);display:grid;place-items:center;margin-bottom:20px}.service-card:nth-child(even) .service-icon{background:#eaf8f8;color:#1cabb4}.service-icon svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.service-card h3{font-size:19px;margin:0 0 8px}.service-card p{font-size:14px;color:var(--muted);margin:0 0 18px;line-height:1.9}.text-link{background:transparent;color:var(--ink);padding:0;display:inline-flex;align-items:center;gap:12px;font-size:12px;font-weight:700}.text-link:hover{color:var(--pink)}.text-link span{color:var(--pink);font-size:19px}.section-top{display:flex;align-items:end;justify-content:space-between;margin-bottom:32px}.section-top .section-head{text-align:right;margin:0}.filter-tabs{display:flex;gap:7px;flex-wrap:wrap}.filter{background:#f5f6f8;color:#7b8290;border:1px solid transparent;border-radius:7px;padding:8px 17px;font-size:12px;font-weight:600}.filter.active{color:var(--pink);background:#fff0f8;border-color:#fbdaee}.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.project-card{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:white;transition:transform .25s}.project-card:hover{transform:translateY(-5px)}.project-card[hidden]{display:none}.project-art{height:245px;position:relative;overflow:hidden;display:grid;place-items:center;direction:ltr}.project-art.one{background:#e9f3ef}.mini-store{width:77%;height:190px;transform:translateY(18px) rotate(-6deg);background:white;box-shadow:0 8px 25px #1b493522;border-radius:5px;padding:14px;color:#284c3b}.store-head{display:flex;justify-content:space-between;font:800 10px Manrope,sans-serif;border-bottom:1px solid #edf1eb;padding-bottom:8px}.store-hero{display:flex;align-items:center;gap:13px;padding-top:16px}.store-copy{width:55%;font:800 22px/1.15 Manrope,sans-serif;letter-spacing:-.8px}.store-copy small{font-size:5px;letter-spacing:0;font-weight:500;display:block;margin-top:8px}.plant{position:relative;width:69px;height:90px}.pot{position:absolute;bottom:0;left:17px;width:40px;height:40px;background:#d7ac8a;clip-path:polygon(0 0,100% 0,85% 100%,15% 100%);border-radius:3px}.leaf{position:absolute;bottom:36px;left:35px;width:26px;height:53px;background:#4e8560;border-radius:100% 0 100% 0;transform:rotate(-38deg);transform-origin:bottom}.leaf:nth-child(2){transform:rotate(20deg);background:#6e9c6d;height:62px}.leaf:nth-child(3){transform:rotate(65deg);height:44px;background:#3d704c}.store-foot{display:flex;gap:8px;margin-top:13px}.store-foot i{height:21px;background:#f1f5ee;flex:1;border-radius:3px}.project-art.two{background:#f3eaf6}.app-frame{width:105px;height:204px;background:#fff;border:4px solid #292138;border-radius:20px;transform:rotate(-10deg) translate(-22px,13px);box-shadow:0 15px 20px #6d46762a;padding:18px 7px 7px;position:relative;z-index:2}.app-frame:before{content:"";position:absolute;width:38px;height:7px;top:0;background:#292138;left:29px;border-radius:0 0 6px 6px}.app-frame .app-greeting{font-size:7px;font-weight:800;direction:rtl}.app-purple{margin-top:9px;border-radius:7px;background:#8c65b5;color:#fff;padding:9px 6px;font-size:7px;line-height:1.5;height:58px}.app-purple strong{font-size:13px;display:block}.app-row{height:29px;border-radius:5px;background:#f5f0f9;margin-top:7px;font-size:6px;padding:7px;color:#84679b}.app-frame.back{position:absolute;transform:rotate(12deg) translate(49px,11px);z-index:1;background:#fdfbff}.app-circle{width:52px;height:52px;border:9px solid #9973bc;border-right-color:#e9dff2;border-radius:50%;margin:12px auto}.project-art.three{background:#f7eee8}.identity{display:flex;align-items:center;transform:rotate(-12deg);gap:12px}.identity-card{width:139px;height:91px;background:#ac6444;color:#fff6e8;box-shadow:0 14px 22px #75482c25;display:flex;flex-direction:column;justify-content:center;align-items:center}.identity-card strong{font:500 24px Georgia,serif;letter-spacing:3px}.identity-card small{font:5px Manrope,sans-serif;letter-spacing:3px;margin-top:6px}.identity-card.light{background:#fff8ee;color:#a56345;transform:translate(-48px,55px)}.identity-card.light strong{font-size:30px;font-style:italic;letter-spacing:0}.project-info{padding:19px 21px;display:flex;justify-content:space-between;align-items:center}.project-info small{color:var(--muted);font-size:11px}.project-info h3{font-size:17px;margin:2px 0 0}.project-open{width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:#f6f7f9;color:var(--ink);font-size:21px}.project-open:hover{color:white;background:var(--pink)}.about{background:#f8fafc}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:95px;align-items:center}.about-copy>p{color:var(--muted);font-size:15px;line-height:1.95}.features{display:grid;grid-template-columns:1fr 1fr;gap:17px;margin-top:25px;font-size:13px;font-weight:600}.features span{display:flex;align-items:center;gap:9px}.check{background:#def4f2;color:#20a9aa;width:21px;height:21px;border-radius:50%;display:inline-grid;place-items:center;font-size:12px}.process{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:18px}.process-card{padding:23px;background:#fff;border:1px solid #e8edf0;border-radius:12px;position:relative}.process-card:nth-child(even){transform:translateY(24px)}.process-card b{font-family:Manrope,sans-serif;font-size:28px;color:#ece2ed}.process-card:nth-child(even) b{color:#d7eeee}.process-card h3{font-size:16px;margin:8px 0 5px}.process-card p{font-size:12px;color:var(--muted);margin:0;line-height:1.9}.cta-section{padding:75px 0}.cta-box{position:relative;overflow:hidden;border-radius:20px;background:#192637;color:white;padding:49px 60px;display:flex;align-items:center;justify-content:space-between;gap:30px}.cta-box:before{content:"";position:absolute;width:320px;height:320px;left:40px;top:-120px;border:1px solid #ffffff0c;border-radius:50%;box-shadow:0 0 0 45px #ffffff03,0 0 0 90px #ffffff03;pointer-events:none}.cta-box .eyebrow{color:#52cbd0;font-size:12px}.cta-box h2{font-size:31px;line-height:1.5;margin:10px 0 5px;letter-spacing:-.5px}.cta-box p{color:#abb6c3;font-size:14px;margin:0}.cta-box .button{flex-shrink:0;position:relative}.footer{border-top:1px solid var(--line);padding:41px 0 0}.footer-main{display:flex;justify-content:space-between;gap:40px;padding-bottom:35px}.footer-description{font-size:12px;color:var(--muted);max-width:300px;margin:16px 0 0}.footer-links{display:flex;align-items:center;gap:26px;font-size:13px;color:#687382}.socials{display:flex;align-items:center;gap:8px}.socials a,.socials button{width:33px;height:33px;border:1px solid var(--line);border-radius:8px;display:grid;place-items:center;font-family:Manrope,sans-serif;font-size:12px;background:#fff;color:#737f8c}.socials a:hover,.socials button:hover{color:var(--pink);border-color:#efb4d6}.footer-bottom{border-top:1px solid var(--line);padding:19px 0;display:flex;justify-content:space-between;color:#9299a2;font-size:11px}.footer-bottom span:last-child{display:flex;gap:4px}.heart{color:var(--pink)}.modal-overlay{position:fixed;inset:0;background:#101c32a8;backdrop-filter:blur(5px);z-index:100;display:none;align-items:center;justify-content:center;padding:20px}.modal-overlay.open{display:flex}.modal{background:#fff;border-radius:20px;width:min(560px,100%);padding:34px;position:relative;max-height:92dvh;overflow-y:auto;box-shadow:0 20px 80px #0002}.close-modal{position:absolute;left:17px;top:17px;width:32px;height:32px;border-radius:50%;background:#f3f5f7;color:#697482;font-size:23px;line-height:1}.modal h2{font-size:26px;margin:10px 0 5px}.modal-intro{color:var(--muted);font-size:14px;margin-top:0}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:15px}label{display:block;font-size:13px;font-weight:600;margin:13px 0 6px}input,textarea,select{width:100%;border:1px solid #e0e5eb;border-radius:8px;padding:10px 12px;background:#fcfdfe;color:var(--ink);font-size:14px;outline:none;transition:border-color .2s}input:focus,textarea:focus,select:focus{border-color:var(--teal);box-shadow:0 0 0 3px #22b9c310}textarea{resize:vertical;min-height:100px}.form-submit{width:100%;margin-top:21px}.form-note{font-size:11px;color:var(--muted);text-align:center;margin:10px 0 0}.success-view{text-align:center;padding:28px 5px}.success-icon{font-size:35px;background:#e6f8f2;color:#20ae86;border-radius:50%;height:74px;width:74px;display:grid;place-items:center;margin:0 auto 22px}.success-view p{font-size:14px;color:var(--muted)}.project-detail-art{border-radius:12px;margin-top:20px;height:220px}.project-tags{display:flex;flex-wrap:wrap;gap:7px;margin:17px 0}.project-tags span{padding:4px 11px;background:#eff8f8;color:#249da4;border-radius:5px;font-size:12px}.toast{position:fixed;bottom:25px;left:50%;transform:translate(-50%,20px);background:#192637;color:white;border-radius:9px;padding:12px 23px;font-size:13px;z-index:120;opacity:0;transition:.25s;pointer-events:none;text-align:center;min-width:260px}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(min-width:1450px){.hero-inner{min-height:710px}}
+@media(max-width:1100px){.container{width:calc(100% - 48px)}.nav{gap:19px}.hero-inner{gap:25px}.hero-art{transform:scale(.87);transform-origin:center right}.hero h1{font-size:45px}.hero-copy>p{font-size:15px}.hero-inner{min-height:620px}.section-top{gap:20px}.filter{padding:7px 11px}.about-grid{gap:45px}.footer-links{gap:17px}}
+@media(max-width:850px){.header{height:80px}.nav{gap:15px;font-size:12px}.header .button{padding:10px 15px;font-size:12px}.brand-text strong{font-size:13px}.brand-icon{width:34px}.brand-text small{font-size:8px;letter-spacing:3px}.hero-inner{gap:0;min-height:570px}.hero h1{font-size:38px}.hero-art{transform:scale(.72);width:470px;transform-origin:center right;margin-left:-100px}.hero-proof{margin-top:23px}.hero-actions .button{padding:11px 16px;font-size:12px}.service-grid{gap:14px}.service-card{padding:21px}.service-card h3{font-size:17px}.section-top{align-items:start;flex-direction:column;gap:22px}.project-grid{gap:15px}.project-art{height:210px}.mini-store{width:88%}.identity{transform:scale(.85) rotate(-12deg)}.project-info{padding:15px}.project-info h3{font-size:15px}.footer-main{flex-wrap:wrap}.about-grid{gap:30px}.about-copy h2,.section-head h2{font-size:29px}.features{grid-template-columns:1fr;gap:10px}.process-card{padding:18px}.cta-box{padding:38px}.cta-box h2{font-size:27px}}
+@media(max-width:680px){.container{width:calc(100% - 36px)}.header{height:76px}.header-inner{gap:12px}.brand-text strong{font-size:13px}.brand-icon{height:44px;width:34px}.header-cta{margin-right:auto}.header .button{padding:8px 13px}.header .button .arrow{display:none}.menu-toggle{display:block;width:36px;height:36px;font-size:22px}.nav{display:none;position:absolute;right:0;left:0;top:75px;background:white;border-bottom:1px solid var(--line);padding:15px 22px;box-shadow:0 16px 22px #1723340a;flex-direction:column;gap:0;font-size:15px}.nav.open{display:flex}.nav a{padding:10px 8px}.nav a.active:after{display:none}.hero-inner{display:flex;flex-direction:column;padding-top:38px;padding-bottom:28px;gap:0}.hero-copy{text-align:center;width:100%}.hero-badge{font-size:11px}.hero h1{font-size:40px;letter-spacing:-1px;line-height:1.4;margin-top:19px}.hero-copy>p{font-size:15px;margin-left:auto;margin-right:auto;max-width:390px}.hero-actions,.hero-proof{justify-content:center}.hero-actions .button{padding:12px 20px;font-size:13px}.hero-proof{margin-top:24px}.hero-art{width:470px;height:435px;transform:scale(.78);transform-origin:top center;margin:30px 0 -85px}.tag-code{right:0}.stats{padding:22px 0}.stat strong{font-size:23px}.stat strong span{font-size:19px}.stat small{font-size:10px}.section{padding:58px 0}.section-head{margin-bottom:29px}.section-head h2,.about-copy h2{font-size:27px}.section-head p{font-size:13px}.eyebrow{font-size:12px}.service-grid{grid-template-columns:1fr 1fr;gap:12px}.service-card{padding:20px 16px}.service-icon{width:42px;height:42px;margin-bottom:15px}.service-card h3{font-size:16px;line-height:1.5}.service-card p{font-size:12px;line-height:1.9;margin-bottom:12px}.text-link{font-size:11px;gap:8px}.project-grid{grid-template-columns:1fr}.project-art{height:260px}.mini-store{width:73%;max-width:300px;height:205px;padding:17px}.store-copy{font-size:26px}.project-info{padding:18px 21px}.project-info h3{font-size:18px}.project-art.two .app-frame{height:220px;width:113px}.project-art.three .identity{transform:scale(1.15) rotate(-12deg)}.section-top{margin-bottom:25px}.filter-tabs{gap:6px}.filter{padding:7px 12px;font-size:11px}.about-grid{grid-template-columns:1fr;gap:30px}.about-copy>p{font-size:14px}.features{grid-template-columns:1fr 1fr;font-size:12px}.process{margin-bottom:24px;gap:13px}.process-card{padding:22px}.cta-section{padding:45px 0}.cta-box{padding:32px 24px;flex-direction:column;text-align:center;gap:24px}.cta-box h2{font-size:25px}.cta-box p{font-size:13px}.cta-box .button{width:100%}.footer{padding-top:30px}.footer-main{gap:24px;padding-bottom:25px}.footer-brand{width:100%}.footer-description{max-width:100%}.footer-links{font-size:12px;gap:18px}.socials{margin-right:auto}.footer-bottom{flex-direction:column;align-items:center;gap:4px;font-size:10px}.modal{padding:29px 22px}.modal h2{font-size:24px}.form-row{gap:10px}.modal-intro{font-size:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
 
-<title>Ghassan Software</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+/* WhatsApp Floating Button */
+.whatsapp-float {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 58px;
+    height: 58px;
+    background: #25D366;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 5px 20px #25d36655;
+    z-index: 90;
+    transition: .25s;
+}
 
-<link rel="stylesheet" href="style.css">
+.whatsapp-float:hover {
+    transform: translateY(-5px) scale(1.06);
+    background: #1ebe5d;
+}
 
-<link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+@media(max-width:680px) {
+    .whatsapp-float {
+        width: 52px;
+        height: 52px;
+        bottom: 18px;
+        right: 18px;
+    }
+}
 
+</style>
 </head>
-
 <body>
-
-<header>
-
-<nav>
-
-<div class="logo">
-
-Ghassan Software
-
-</div>
-
-<ul>
-
-<li><a href="#">الرئيسية</a></li>
-
-<li><a href="#services">الخدمات</a></li>
-
-<li><a href="#portfolio">الأعمال</a></li>
-
-<li><a href="#contact">اتصل بنا</a></li>
-
-</ul>
-
-</nav>
-
-</header>
-
-<section class="hero">
-
-<div class="hero-text">
-
-<h1>
-
-نحو حلول رقمية تصنع الفرق
-
-</h1>
-
-<p>
-
-نصمم مواقع إلكترونية احترافية وتطبيقات حديثة ومتاجر إلكترونية تساعد مشروعك على النجاح.
-
-</p>
-
-<a href="#contact" class="btn">
-
-ابدأ مشروعك
-
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none"><symbol id="brand-symbol" viewBox="0 0 48 64"><path d="M25 2C9 25 40 31 35 53C49 31 18 23 25 2Z" fill="#e50089"/><path d="M19 11C4 34 33 40 30 57C40 39 12 30 19 11Z" fill="#ed3ba3"/><path d="M7 34L3 58H25L20 50H12L7 34Z" fill="#22b9c3"/><path d="M7 34L16 42L20 58" fill="none" stroke="#22b9c3" stroke-width="4" stroke-linejoin="round"/></symbol></svg>
+<header class="header">
+<div class="container header-inner">
+<a class="brand" href="#home" aria-label="Ghassan Softwareوير، الرئيسية">
+<svg class="brand-icon" aria-hidden="true"><use href="#brand-symbol"/></svg>
+<span class="brand-text" dir="ltr"><strong><span>GHASSAN</span> SOFTWARE</strong><small>IDEAS INTO REALITY</small></span>
 </a>
-
+<nav class="nav" id="main-nav" aria-label="القائمة الرئيسية">
+<a class="active" href="#home">الرئيسية</a><a href="#services">خدماتنا</a><a href="#work">أعمالنا</a><a href="#about">من نحن</a><a href="#contact">تواصل معنا</a>
+</nav>
+<button class="button primary header-cta" data-inquiry>لنبدأ مشروعك <span class="arrow">↖</span></button>
+<button class="menu-toggle" id="menu-toggle" aria-label="فتح القائمة" aria-expanded="false" aria-controls="main-nav">☰</button>
 </div>
-
-<div class="hero-image">
-
-<img src="logo.png">
-
+</header>
+<main>
+<section class="hero" id="home">
+<div class="container hero-inner">
+<div class="hero-copy">
+<div class="hero-badge"><span></span> شريكك في رحلة التحول الرقمي</div>
+<h1>أفكارك تستحق<br>أن تصبح <em>واقعًا رقميًا.</em></h1>
+<p>نمزج الإبداع بالتقنية لنصنع مواقع وتطبيقات وهويات بصرية تترك أثرًا. من أول فكرة، إلى آخر تفصيلة.</p>
+<div class="hero-actions">
+<button class="button primary" data-inquiry>ابدأ مشروعك معنا <span class="arrow">↖</span></button>
+<a class="button secondary" href="#work">اكتشف أعمالنا <span class="arrow">←</span></a>
 </div>
-
+<div class="hero-proof">
+<div class="avatars" aria-hidden="true"><span class="avatar">أ</span><span class="avatar">م</span><span class="avatar">س</span><span class="avatar">+50</span></div>
+<div class="proof-text"><div class="stars" aria-label="تقييم 5 نجوم">★★★★★</div><b>شراكات نفخر بها،</b> ونجاحات نكبر معها</div>
+</div>
+</div>
+<div class="hero-art" role="img" aria-label="تصاميم مواقع وتطبيقات عصرية من Ghassan Softwareوير">
+<div class="art-glow"></div><div class="art-orbit"></div><span class="art-spark">✧</span><span class="art-dot"></span>
+<div class="browser">
+<div class="browser-bar"><i></i><i></i><i></i><span class="url">www.your-next-idea.com</span></div>
+<div class="mock-nav"><div class="mock-logo">n<span>o</span>va.</div><span class="mock-links">Home About Services Contact</span></div>
+<div class="mock-main"><div class="mock-copy"><div class="mock-small">CREATE SOMETHING GREAT</div><div class="mock-title">Ideas made<br><span>beautiful.</span></div><div class="mock-line"></div><div class="mock-line short"></div><span class="mock-button">Explore more ↗</span></div><div class="mock-shape"><div class="abstract-ring"></div></div></div>
+<div class="mock-bottom"><div class="mock-tile"><b>01.</b> Creative design</div><div class="mock-tile"><b>02.</b> Digital experience</div><div class="mock-tile"><b>03.</b> Built for growth</div></div>
+</div>
+<div class="phone"><div class="phone-top"><span>9:41</span><span>▮▮ ▰</span></div><div class="phone-title">كل ما تحب،<br>أقرب إليك ✨</div><div class="phone-banner">تجربة تسوّق<br>بطريقتك الخاصة</div><div class="phone-cards"><div class="phone-card">◈</div><div class="phone-card">✦</div></div><div class="phone-bottom">⌂ ♡ ◉</div></div>
+<div class="float-tag tag-code"><span class="tag-icon" dir="ltr">⌘</span><div><strong>تطوير بمعايير عالمية</strong><small>أداء أسرع. تجربة أفضل.</small></div></div>
+<div class="float-tag tag-done"><span class="tag-icon">✓</span><div><strong>من الفكرة إلى الإطلاق</strong><small>نهتم بكل التفاصيل</small></div></div>
+</div>
+</div>
 </section>
-
-<section id="services">
-
-<h2>
-
-خدماتنا
-
-</h2>
-
-<div class="cards">
-
-<div class="card">
-
-<i class="fa-solid fa-code"></i>
-
-<h3>
-
-تطوير مواقع
-
-</h3>
-
-<p>
-
-HTML CSS JavaScript PHP Laravel
-
-</p>
-
+<div class="stats-strip">
+<div class="container stats">
+<div class="stat"><strong>120<span>+</span></strong><small>مشروع تم إنجازه</small></div>
+<div class="stat"><strong>50<span>+</span></strong><small>عميل يثق بنا</small></div>
+<div class="stat"><strong>5<span>+</span></strong><small>سنوات من الإبداع</small></div>
+<div class="stat"><strong>98<span>%</span></strong><small>رضا عملائنا</small></div>
 </div>
-
-<div class="card">
-
-<i class="fa-solid fa-mobile-screen"></i>
-
-<h3>
-
-تطبيقات Flutter
-
-</h3>
-
-<p>
-
-Android & IOS
-
-</p>
-
 </div>
-
-<div class="card">
-
-<i class="fa-solid fa-cart-shopping"></i>
-
-<h3>
-
-متاجر إلكترونية
-
-</h3>
-
-<p>
-
-WooCommerce
-
-Laravel
-
-</p>
-
+<section class="section services" id="services">
+<div class="container">
+<div class="section-head"><span class="eyebrow">ماذا نقدم؟</span><h2>حلول متكاملة، لطموح بلا حدود</h2><p>كل ما تحتاجه علامتك للانطلاق والتميز في العالم الرقمي، في مكان واحد.</p></div>
+<div class="service-grid">
+<article class="service-card"><div class="service-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01m0 6-3 2.5 3 2.5m4-5 3 2.5-3 2.5"/></svg></div><h3>تطوير المواقع الإلكترونية</h3><p>مواقع احترافية ومتاجر إلكترونية سريعة ومتجاوبة، تُبرز أعمالك وتحوّل زوارك إلى عملاء.</p><button class="text-link" data-service="تطوير المواقع الإلكترونية">لنبنِ موقعك القادم <span>←</span></button></article>
+<article class="service-card"><div class="service-icon"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 5h4m-3 14h2M9 10l2 2 4-4"/></svg></div><h3>برمجة تطبيقات الجوال</h3><p>تطبيقات iOS وAndroid بتجربة استخدام سلسة، تربطك بعملائك وتضع خدماتك بين أيديهم.</p><button class="text-link" data-service="برمجة تطبيقات الجوال">حوّل فكرتك إلى تطبيق <span>←</span></button></article>
+<article class="service-card"><div class="service-icon"><svg viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5"/></svg></div><h3>تصميم الهوية البصرية</h3><p>هوية متكاملة تعكس شخصيتك وقيم علامتك، وتحكي قصتك بأسلوب بصري لا يُنسى.</p><button class="text-link" data-service="تصميم الهوية البصرية">لنصنع هويتك <span>←</span></button></article>
+<article class="service-card"><div class="service-icon"><svg viewBox="0 0 24 24"><path d="m4 10 13-5v14L4 14v-4Zm0 0H2v4h2m3 2 2 5h3l-2-4M20 7l2-2m-2 7h3m-3 5 2 2"/></svg></div><h3>إعلانات السوشيال ميديا</h3><p>تصاميم إعلانية مبتكرة ومحتوى بصري جذاب، يلفت الأنظار ويزيد تفاعل جمهورك مع علامتك.</p><button class="text-link" data-service="إعلانات السوشيال ميديا">اجعل علامتك حديثهم <span>←</span></button></article>
+<article class="service-card"><div class="service-icon"><svg viewBox="0 0 24 24"><path d="m12 3 7 7-7 11-7-11 7-7Zm-7 7h14m-7-7v18"/><path d="m3 3 1 1m16 0 1-1M2 15h2m16 0h2"/></svg></div><h3>تصميم الشعارات</h3><p>شعار فريد وبسيط يحمل جوهر علامتك، ويترك انطباعًا قويًا من النظرة الأولى.</p><button class="text-link" data-service="تصميم الشعارات">ابدأ بصمتك الخاصة <span>←</span></button></article>
+<article class="service-card"><div class="service-icon"><svg viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3m13-5h3a2 2 0 0 1 2 2v3M3 16v3a2 2 0 0 0 2 2h3m8 0h3a2 2 0 0 0 2-2v-3"/><rect x="7" y="7" width="10" height="10" rx="2"/><path d="m10 12 1.5 1.5L14 11"/></svg></div><h3>تصميم تجربة المستخدم</h3><p>واجهات تجمع بين الجمال وسهولة الاستخدام، نرسم كل تفصيلة فيها حول احتياجات عملائك.</p><button class="text-link" data-service="تصميم تجربة المستخدم">اصنع تجربة استثنائية <span>←</span></button></article>
 </div>
-
-<div class="card">
-
-<i class="fa-solid fa-palette"></i>
-
-<h3>
-
-تصميم هوية بصرية
-
-</h3>
-
-<p>
-
-Logos Branding
-
-</p>
-
 </div>
-
-</div>
-
 </section>
-
-<section id="portfolio">
-
-<h2>
-
-آخر أعمالنا
-
-</h2>
-
-<div class="gallery">
-
-<div class="project">
-
-<img src="project1.jfif">
-
+<section class="section" id="work">
+<div class="container">
+<div class="section-top">
+<div class="section-head"><span class="eyebrow">مختارات من إبداعنا</span><h2>أعمال تتحدث عنا</h2><p>لمحة عن الأفكار التي منحناها حياة جديدة.</p></div>
+<div class="filter-tabs" role="group" aria-label="تصفية الأعمال"><button class="filter active" data-filter="all" aria-pressed="true">كل الأعمال</button><button class="filter" data-filter="web" aria-pressed="false">مواقع إلكترونية</button><button class="filter" data-filter="app" aria-pressed="false">تطبيقات</button><button class="filter" data-filter="brand" aria-pressed="false">هوية بصرية</button></div>
 </div>
-
-<div class="project">
-
-<img src="project2.jfif">
-
+<div class="project-grid">
+<article class="project-card" data-category="web">
+<div class="project-art one"><div class="mini-store"><div class="store-head"><span>root.</span><span>Shop &nbsp; About &nbsp; ☰</span></div><div class="store-hero"><div class="store-copy">A little green.<br>A lot of life.<small>Bring nature into your everyday.</small></div><div class="plant"><i class="leaf"></i><i class="leaf"></i><i class="leaf"></i><i class="pot"></i></div></div><div class="store-foot"><i></i><i></i><i></i></div></div></div>
+<div class="project-info"><div><small>تصميم وتطوير متجر إلكتروني</small><h3>روت — حياة أكثر خضرة</h3></div><button class="project-open" data-project="web" aria-label="عرض مشروع روت">↖</button></div>
+</article>
+<article class="project-card" data-category="app">
+<div class="project-art two"><div class="app-frame"><div class="app-greeting">صباح الخير، سارة ☀</div><div class="app-purple">خطوة أقرب لأهدافك<strong>كل يوم، أفضل.</strong></div><div class="app-row">◉ &nbsp; أنشطتك اليومية</div><div class="app-row">✧ &nbsp; اكتشف رحلتك</div><div class="app-row">♡ &nbsp; إنجازاتك هذا الأسبوع</div></div><div class="app-frame back"><div class="app-greeting">إنجازات تستحق الفخر</div><div class="app-circle"></div><div class="app-row">هدفك اليومي &nbsp; 85%</div><div class="app-row">رحلتك نحو الأفضل</div></div></div>
+<div class="project-info"><div><small>تصميم وبرمجة تطبيق جوال</small><h3>خطوة — كل يوم إنجاز</h3></div><button class="project-open" data-project="app" aria-label="عرض مشروع خطوة">↖</button></div>
+</article>
+<article class="project-card" data-category="brand">
+<div class="project-art three"><div class="identity"><div class="identity-card"><strong>AROMA</strong><small>CRAFTED WITH SOUL</small></div><div class="identity-card light"><strong>a.</strong><small>THE ART OF COFFEE</small></div></div></div>
+<div class="project-info"><div><small>شعار وهوية بصرية متكاملة</small><h3>أروما — تفاصيل تصنع الفرق</h3></div><button class="project-open" data-project="brand" aria-label="عرض مشروع أروما">↖</button></div>
+</article>
 </div>
-
-<div class="project">
-
-<img src="project3.jfif">
-
+<p style="font-size:11px;color:#9aa1ab;margin:16px 0 0;text-align:center">نماذج تصورية توضّح أسلوبنا في التصميم والتطوير.</p>
 </div>
-
-</div>
-
 </section>
-
-<section id="contact">
-
-<h2>
-
-تواصل معنا
-
-</h2>
-
-<form>
-
-<input type="text" placeholder="الاسم">
-
-<input type="email" placeholder="البريد الإلكتروني">
-
-<textarea placeholder="اكتب رسالتك"></textarea>
-
-<button>
-
-إرسال
-
-</button>
-
-</form>
-
+<section class="section about" id="about">
+<div class="container about-grid">
+<div class="about-copy"><span class="eyebrow">أكثر من مجرد شركة برمجيات</span><h2>فريقك التقني،<br>وشريك نجاحك الإبداعي.</h2><p>في Ghassan Softwareوير، نؤمن أن خلف كل مشروع ناجح فكرة تستحق الاهتمام. نجمع شغف التصميم بخبرة البرمجة لنقدّم حلولًا مدروسة، تُعبّر عنك وتساعد أعمالك على النمو.</p><div class="features"><span><i class="check">✓</i> حلول مصممة خصيصًا لك</span><span><i class="check">✓</i> التزام بالجودة والمواعيد</span><span><i class="check">✓</i> تواصل واضح في كل خطوة</span><span><i class="check">✓</i> دعم مستمر بعد الإطلاق</span></div></div>
+<div class="process">
+<div class="process-card"><b>01</b><h3>نستمع ونفهم</h3><p>نتعرف على فكرتك وأهدافك وجمهورك، ونضع خطة واضحة.</p></div>
+<div class="process-card"><b>02</b><h3>نبتكر ونصمم</h3><p>نترجم رؤيتك إلى تصميم فريد يجمع الجمال والوظيفة.</p></div>
+<div class="process-card"><b>03</b><h3>نطوّر ونتقن</h3><p>نبني مشروعك بأحدث التقنيات، ونختبر أدق التفاصيل.</p></div>
+<div class="process-card"><b>04</b><h3>نطلق ونواكب</h3><p>نحتفل بانطلاقتك، ونبقى إلى جانبك في كل خطوة تالية.</p></div>
+</div>
+</div>
 </section>
+<section class="cta-section" id="contact">
+<div class="container"><div class="cta-box"><div><span class="eyebrow">فكرتك القادمة تبدأ من هنا</span><h2>جاهز لنصنع شيئًا استثنائيًا؟</h2><p>أخبرنا عن طموحك، ولنرسم معًا أولى خطوات نجاحك الرقمي.</p></div><button class="button primary" data-inquiry>لنتحدث عن مشروعك <span class="arrow">↖</span></button></div></div>
+</section>
+</main>
+<footer class="footer">
+<div class="container">
+<div class="footer-main">
+<div class="footer-brand"><a class="brand" href="#home"><svg class="brand-icon" aria-hidden="true"><use href="#brand-symbol"/></svg><span class="brand-text" dir="ltr"><strong><span>GHASSAN</span> SOFTWARE</strong><small>IDEAS INTO REALITY</small></span></a><p class="footer-description">نصنع تجارب رقمية تجمع بين الإبداع والتقنية.<br>لنحوّل أفكار اليوم إلى نجاحات الغد.</p></div>
+<div class="footer-links"><a href="#services">خدماتنا</a><a href="#work">أعمالنا</a><a href="#about">من نحن</a><a href="#contact">تواصل معنا</a></div>
 
-<footer>
+
+<div class="socials">
+
+    <a href="https://wa.me/970569970153"
+       target="_blank" rel="noopener noreferrer"
+       aria-label="واتساب">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <a href="https://www.facebook.com/Ghassan.Software/"
+       target="_blank" rel="noopener noreferrer"
+       aria-label="فيسبوك">
+        <i class="fa-brands fa-facebook-f"></i>
+    </a>
+
+    <a href="https://www.instagram.com/ghassan.software/"
+       target="_blank" rel="noopener noreferrer"
+       aria-label="إنستغرام">
+        <i class="fa-brands fa-instagram"></i>
+    </a>
+
+    <button id="share-site" aria-label="مشاركة الموقع">
+        <i class="fa-solid fa-share-nodes"></i>
+    </button>
+
+</div>
 
 
-
-    <p>نحو حلول رقمية تصنع الفرق</p>
-
-    <div class="social-links">
-
-        <a href="https://wa.me/970569970153" target="_blank" title="WhatsApp">
-            <i class="fa-brands fa-whatsapp"></i>
-        </a>
-
-        <a href="https://www.facebook.com/share/1CtnquYXkH/" target="_blank" title="Facebook">
-            <i class="fa-brands fa-facebook"></i>
-        </a>
-
-        <a href="https://www.instagram.com/ghassan.software/" target="_blank" title="Instagram">
-            <i class="fa-brands fa-instagram"></i>
-        </a>
-
-        <a href="https://github.com/alaa1995" target="_blank" title="GitHub">
-            <i class="fa-brands fa-github"></i>
-        </a>
-
-    </div>
-
-    <p class="copy">
-        © 2026 Ghassan Software. جميع الحقوق محفوظة.
-    </p>
-
+</div>
+<div class="footer-bottom"><span>© <span id="year">2026</span> Ghassan Softwareوير. جميع الحقوق محفوظة.</span><span>صُنع بشغف <b class="heart">♡</b> لنصنع الفرق.</span></div>
+</div>
 </footer>
+<div class="modal-overlay" id="inquiry-modal" role="dialog" aria-modal="true" aria-labelledby="inquiry-title">
+<div class="modal"><button class="close-modal" aria-label="إغلاق">×</button>
+<div id="inquiry-content"><span class="eyebrow">نبدأ بفكرة</span><h2 id="inquiry-title">أخبرنا عن مشروعك</h2><p class="modal-intro">يسعدنا التعرف عليك. املأ التفاصيل لنجهّز ملخص مشروعك.</p>
+<form id="inquiry-form">
+<div class="form-row"><div><label for="name">الاسم الكامل *</label><input id="name" name="name" placeholder="كيف نناديك؟" required minlength="2" autocomplete="name"></div><div><label for="email">البريد الإلكتروني *</label><input id="email" name="email" type="email" placeholder="you@example.com" required autocomplete="email" dir="ltr"></div></div>
+<label for="service">الخدمة المطلوبة *</label><select id="service" name="service" required><option value="">اختر الخدمة المناسبة</option>تطوير المواقع الإلكترونية</option><option>برمجة تطبيقات الجوال</option><option>تصميم الهوية البصرية</option><option>إعلانات السوشيال ميديا</option><option>تصميم الشعارات</option><option>تصميم تجربة المستخدم</option><option>مشروع متكامل / استشارة</option></select>
+<label for="details">نبذة عن فكرتك *</label><textarea id="details" name="details" placeholder="ما الذي تود أن نصنعه معًا؟ أخبرنا عن أهدافك وأهم تفاصيل مشروعك..." required minlength="10"></textarea>
+<button class="button primary form-submit" type="submit">تجهيز طلب المشروع <span class="arrow">←</span></button>
+<p class="form-note">تُحفظ مسودة طلبك على جهازك فقط، ويمكنك تنزيلها ومشاركتها.</p>
+</form>
+</div>
+<div class="success-view" id="success-view" hidden><div class="success-icon">✓</div><h2>فكرتك أصبحت خطوة أقرب!</h2><p id="success-message"></p><button class="button primary" id="download-brief">تنزيل ملخص المشروع <span class="arrow">↓</span></button>
 
-<script src="script.js"></script>
+<p class="form-note">
+تم تجهيز بيانات طلبك في واتساب. يرجى الضغط على زر إرسال لإيصال الطلب إلينا.</p><button class="text-link" id="new-inquiry" style="margin-top:20px">إعداد طلب جديد <span>←</span></button></div>
+</div></div>
+<div class="modal-overlay" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="project-title"><div class="modal"><button class="close-modal" aria-label="إغلاق">×</button><span class="eyebrow">نظرة أقرب</span><h2 id="project-title"></h2><div id="project-preview"></div><div class="project-tags" id="project-tags"></div><p class="modal-intro" id="project-description"></p><button class="button primary" id="similar-project">أريد مشروعًا مشابهًا <span class="arrow">↖</span></button></div></div>
+<div class="toast" id="toast" role="status"></div>
+<script>
+(function(){
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+let lastFocus,activeModal,brief=null,toastTimer;
+const menu=$('#menu-toggle'),nav=$('#main-nav');
+function closeMenu(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰'}
+menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'×':'☰'});
+$$('.nav a').forEach(a=>a.addEventListener('click',closeMenu));
+document.addEventListener('click',e=>{if(!e.target.closest('.header'))closeMenu()});
+function openModal(modal){if(activeModal)activeModal.classList.remove('open');else lastFocus=document.activeElement;activeModal=modal;modal.classList.add('open');document.body.style.overflow='hidden';setTimeout(()=>modal.querySelector('input,button').focus(),40)}
+function closeModal(){if(!activeModal)return;activeModal.classList.remove('open');activeModal=null;document.body.style.overflow='';if(lastFocus)lastFocus.focus()}
+$$('.close-modal').forEach(b=>b.addEventListener('click',closeModal));
+$$('.modal-overlay').forEach(m=>m.addEventListener('click',e=>{if(e.target===m)closeModal()}));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal();closeMenu()}if(e.key==='Tab'&&activeModal){const items=[...activeModal.querySelectorAll('button,input,select,textarea,a[href]')].filter(el=>el.offsetParent!==null);const first=items[0],last=items[items.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}});
+function inquiry(service){$('#inquiry-content').hidden=false;$('#success-view').hidden=true;if(service)$('#service').value=service;openModal($('#inquiry-modal'));closeMenu()}
+$$('[data-inquiry]').forEach(b=>b.addEventListener('click',()=>inquiry()));
+$$('[data-service]').forEach(b=>b.addEventListener('click',()=>inquiry(b.dataset.service)));
+$$('.filter').forEach(b=>b.addEventListener('click',()=>{$$('.filter').forEach(t=>{t.classList.remove('active');t.setAttribute('aria-pressed','false')});b.classList.add('active');b.setAttribute('aria-pressed','true');$$('.project-card').forEach(c=>c.hidden=b.dataset.filter!=='all'&&c.dataset.category!==b.dataset.filter)}));
+const projects={
+web:{title:'روت — حياة أكثر خضرة',tags:['متجر إلكتروني','تصميم متجاوب','تجربة المستخدم'],description:'تصوّر لمتجر نباتات يجمع ألوان الطبيعة بتجربة تسوق بسيطة. يتضمن التصميم صفحات المنتجات، التصنيفات وسلة الشراء، مع واجهات متوافقة مع الهواتف. هذا نموذج إبداعي توضيحي وليس متجرًا منشورًا.',service:'تطوير المواقع الإلكترونية'},
+app:{title:'خطوة — كل يوم إنجاز',tags:['iOS و Android','تطبيق جوال','تصميم واجهات'],description:'تصوّر لتطبيق يساعد المستخدم على بناء عادات أفضل وتتبع أهدافه اليومية. صُمّمت التجربة حول الوضوح والتحفيز، من لوحة الإنجازات إلى متابعة التقدم. هذا نموذج إبداعي توضيحي.',service:'برمجة تطبيقات الجوال'},
+brand:{title:'أروما — تفاصيل تصنع الفرق',tags:['هوية بصرية','تصميم شعار','مطبوعات'],description:'تصوّر لهوية علامة قهوة متخصصة، مستوحى من دفء الألوان الترابية وبساطة التفاصيل. يشمل اتجاه الشعار، لوحة الألوان وتطبيقات الهوية على البطاقات والمطبوعات. هذا نموذج إبداعي توضيحي.',service:'تصميم الهوية البصرية'}
+};
+let currentProject;
+$$('[data-project]').forEach(b=>b.addEventListener('click',()=>{currentProject=projects[b.dataset.project];$('#project-title').textContent=currentProject.title;$('#project-description').textContent=currentProject.description;$('#project-tags').replaceChildren(...currentProject.tags.map(tag=>{const el=document.createElement('span');el.textContent=tag;return el}));const art=b.closest('.project-card').querySelector('.project-art').cloneNode(true);art.classList.add('project-detail-art');$('#project-preview').replaceChildren(art);openModal($('#project-modal'))}));
+$('#similar-project').addEventListener('click',()=>inquiry(currentProject.service));
+const form=$('#inquiry-form');
+try{const draft=JSON.parse(localStorage.getItem('ghassan-draft'));if(draft)for(const [key,val]of Object.entries(draft)){if(form.elements[key])form.elements[key].value=val}}catch(e){}
 
+form.addEventListener('input',()=>{try{localStorage.setItem('ghassan-draft',JSON.stringify(Object.fromEntries(new FormData(form))))}catch(e){}});
+
+
+
+form.addEventListener('submit', e => {
+    e.preventDefault();
+
+    if (!form.reportValidity()) return;
+
+    brief = Object.fromEntries(new FormData(form));
+
+    // تجهيز رسالة واتساب
+    const message = `
+مرحباً Ghassan Softwareوير 👋
+
+لدي طلب مشروع جديد من خلال الموقع الإلكتروني.
+
+━━━━━━━━━━━━━━
+📌 بيانات العميل
+━━━━━━━━━━━━━━
+
+👤 الاسم: ${brief.name}
+
+📧 البريد الإلكتروني: ${brief.email}
+
+🛠 الخدمة المطلوبة:
+${brief.service}
+
+📝 تفاصيل المشروع:
+${brief.details}
+
+━━━━━━━━━━━━━━
+شكراً لكم 🌸
+`;
+
+    // إنشاء رابط واتساب
+    const whatsappURL =
+        "https://wa.me/970569970153?text=" +
+        encodeURIComponent(message);
+
+    // فتح محادثة واتساب
+    window.open(whatsappURL, '_blank');
+
+    // عرض رسالة التأكيد
+    $('#inquiry-content').hidden = true;
+    $('#success-view').hidden = false;
+
+    $('#success-message').textContent =
+        `شكراً ${brief.name}، تم تجهيز طلبك وفتح محادثة واتساب مع فريق Ghassan Softwareوير. اضغط على إرسال داخل واتساب لإتمام إرسال طلبك.`;
+
+    $('#download-brief').focus();
+});
+
+
+$('#new-inquiry').addEventListener('click',()=>{form.reset();try{localStorage.removeItem('ghassan-draft')}catch(e){}inquiry()});
+$('#download-brief').addEventListener('click',()=>{if(!brief)return;const text=`Ghassan Softwareوير | ملخص مشروع جديد\n${'—'.repeat(30)}\nالاسم: ${brief.name}\nالبريد الإلكتروني: ${brief.email}\nالخدمة: ${brief.service}\n\nتفاصيل المشروع:\n${brief.details}\n\nتاريخ إعداد الملخص: ${new Date().toLocaleDateString('ar')}\n\nملاحظة: تم إنشاء هذا الملخص محليًا ولم يتم إرساله تلقائيًا.`;const url=URL.createObjectURL(new Blob(['\uFEFF'+text],{type:'text/plain;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='Ghassan-Software-Project-Brief.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);showToast('تم تنزيل ملخص مشروعك بنجاح')});
+function showToast(text){clearTimeout(toastTimer);$('#toast').textContent=text;$('#toast').classList.add('show');toastTimer=setTimeout(()=>$('#toast').classList.remove('show'),3500)}
+async function copy(text){try{await navigator.clipboard.writeText(text);showToast('تم نسخ الرابط بنجاح')}catch(e){showToast('يمكنك نسخ رابط الموقع من شريط العنوان')}}
+$('#share-site').addEventListener('click',async()=>{if(navigator.share){try{await navigator.share({title:'Ghassan Softwareوير',text:'نحوّل أفكارك إلى تجارب رقمية.',url:location.href.split('#')[0]})}catch(e){if(e.name!=='AbortError')copy(location.href.split('#')[0])}}else copy(location.href.split('#')[0])});
+$('#copy-contact').addEventListener('click',()=>copy(location.href.split('#')[0]+'#contact'));
+$('#year').textContent=new Date().getFullYear();
+if('IntersectionObserver'in window){const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){$$('.nav a').forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+entry.target.id))}})},{rootMargin:'-15% 0px -55% 0px',threshold:0});$$('main section[id]').forEach(s=>observer.observe(s))}
+})();
+</script>
+
+<a class="whatsapp-float"
+   href="https://wa.me/970569970153"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="تواصل معنا عبر واتساب">
+
+   <svg viewBox="0 0 32 32" width="29" height="29"
+        fill="currentColor">
+      <path d="M16 .5A15.4 15.4 0 0 0 2.7 23.7L.5 31.5l8-2.1A15.5 15.5 0 1 0 16 .5zm0 28.3a12.8 12.8 0 0 1-6.5-1.8l-.5-.3-4.8 1.3 1.3-4.7-.3-.5A12.8 12.8 0 1 1 16 28.8zm7-9.6c-.4-.2-2.2-1.1-2.6-1.2-.3-.1-.6-.2-.8.2-.3.4-1 1.2-1.2 1.5-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8l.6-.7c.2-.2.3-.4.4-.6.1-.2 0-.5 0-.7l-1.2-2.8c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.4-1.2 1.2-1.2 2.9s1.2 3.3 1.4 3.5c.2.3 2.4 3.7 5.8 5.1 3.4 1.3 3.4.9 4.1.8.6-.1 2.2-.9 2.5-1.8.3-.9.3-1.6.2-1.8-.1-.2-.3-.3-.7-.5z"/>
+   </svg>
+</a>
 </body>
-
 </html>
